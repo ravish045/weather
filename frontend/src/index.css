@@ -1,0 +1,12 @@
+/*
+  These are the basic Tailwind CSS directives.
+  They are necessary for the Tailwind utility classes to work correctly in your app.
+*/
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Add some custom styles here if needed */
+body {
+  font-family: 'Inter', sans-serif;
+}
